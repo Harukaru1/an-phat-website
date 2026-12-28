@@ -14,4 +14,3 @@
 - [ ] Thông báo cách xử lý dữ liệu cá nhân trước khi form nhận dữ liệu thật.
 - [ ] Đưa mã nguồn React, Tailwind và cấu hình build vào repo.
 - [ ] Chọn nơi triển khai và tên miền.
-- [ ] Bật GitHub Actions để tự chạy kiểm tra cho mỗi pull request.
