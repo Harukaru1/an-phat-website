@@ -1,0 +1,25 @@
+name: Kiểm tra
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Kiểm tra file và link
+        run: python3 scripts/check_site.py
+      - name: Kiểm tra cú pháp JavaScript
+        run: for f in site/js/*.js; do node --check "$f"; done
+      - name: Chạy kiểm thử
+        run: node --test tests/*.test.js
