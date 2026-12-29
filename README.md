@@ -9,7 +9,7 @@ Trang giới thiệu bộ phần mềm quản lý dành cho trường học, S�
 [![Kiểm tra](https://github.com/Harukaru1/an-phat-website/actions/workflows/ci.yml/badge.svg)](https://github.com/Harukaru1/an-phat-website/actions/workflows/ci.yml)
 ![Trạng thái](https://img.shields.io/badge/tr%E1%BA%A1ng%20th%C3%A1i-b%E1%BA%A3n%20nh%C3%A1p-ffd23f)
 
-[Xem bản nháp](https://claude.ai/artifact/VQQs2TqQtzQL7uLDRhE2i7) · [Kiến trúc](docs/architecture.md) · [Cập nhật nội dung](docs/content-guide.md) · [Việc còn lại](docs/open-items.md)
+[Kiến trúc](docs/architecture.md) · [Cập nhật nội dung](docs/content-guide.md) · [Việc còn lại](docs/open-items.md)
 
 </div>
 
