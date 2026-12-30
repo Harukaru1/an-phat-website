@@ -4,7 +4,7 @@
 
 # Website An Phát
 
-Trang giới thiệu bộ phần mềm quản lý dành cho trường học, Sở GD&ĐT và UBND xã, phường.
+Trang giới thiệu bộ phần mềm quản lý dành cho trường học và Sở GD&ĐT.
 
 [![Kiểm tra](https://github.com/Harukaru1/an-phat-website/actions/workflows/ci.yml/badge.svg)](https://github.com/Harukaru1/an-phat-website/actions/workflows/ci.yml)
 ![Trạng thái](https://img.shields.io/badge/tr%E1%BA%A1ng%20th%C3%A1i-b%E1%BA%A3n%20nh%C3%A1p-ffd23f)
